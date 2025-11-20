@@ -1,4 +1,4 @@
-### Caso de Teste 1: Compra concluída com sucesso
+### Caso de Teste 1: Compra finalizada com sucesso
 | ID       | Descrição                                                        |
 | :------- | :---------------------------------------------------------------- |
 |C3-CT1	 | Compra lançada, estoque atualizado e caixa alimentado.|
@@ -43,7 +43,7 @@
 | Teste evidenciado e aprovado|
 | https://drive.google.com/file/d/11vk6k5aOAQVVZkkXl86Q-OZZPVMIoXgF/view?usp=drive_link |
 
-### Caso de Teste 3: Fornecedor cadastrado com sucesso
+### Caso de Teste 3: Fornecedor cadastrando corretamente
 | ID       | Descrição                                                        |
 | :------- | :---------------------------------------------------------------- |
 |C3-CT3	 | Fornecedor cadastado no sistema, e redirecionado para a tela de fornecedores.|

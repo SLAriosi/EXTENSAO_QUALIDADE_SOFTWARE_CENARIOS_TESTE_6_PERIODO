@@ -20,7 +20,7 @@
 |https://drive.google.com/file/d/1BDq-WQRLhimwLddrFCOdjoGDINm9ZtEk/view?usp=drive_link|
 
 
-### Caso de Teste 2: Finalizar venda sem selecionar tipo de documento
+### Caso de Teste 2: Finalizar venda não selecionando o tipo de documento
 | ID       | Descrição                                                        |
 | :------- | :---------------------------------------------------------------- |
 |C2-CT2	 | Sistema deve impedir finalização sem forma de pagamento.|

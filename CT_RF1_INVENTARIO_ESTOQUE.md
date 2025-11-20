@@ -1,4 +1,4 @@
-### Caso de Teste 1: Importar XML inválido
+### Caso de Teste 1: Importação XML inválido
 | ID       | Descrição                                                        |
 | ------- | ---------------------------------------------------------------- |
 |C1-CT1	 | Sistema deve recusar XML inválido.|
@@ -22,7 +22,7 @@
 |Teste realizado e evidenciado|
 |https://drive.google.com/file/d/1cTm5D3Wp5sViF_szMLfCwxYsQo8FhPvc/view?usp=drive_link|
 
-### Caso de Teste 2: Importar XML corretamente e gerar compra
+### Caso de Teste 2: Importação do XML de forma correta e gerar compra
 | ID       | Descrição                                                       |
 | ------- | ---------------------------------------------------------------- |
 |C1-CT2	 | Importação de XML válido alimenta estoque corretamente.         |
